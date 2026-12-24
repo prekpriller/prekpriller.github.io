@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品传奇精品66网站_传奇复古版本_精品传奇官网</title>
+<meta name="description" content="精品传奇精品66网站是专注复古传奇的官方平台，提供精品传奇版本介绍、开区资讯、玩法解析与玩家社区，复古耐玩，长久稳定，欢迎查阅。">
+<meta name="keywords" content="精品传奇,精品66网站,传奇复古,精品传奇官网,传奇版本">
+<link rel="canonical" href="https://www.jingpin66.example/">
+<meta property="og:title" content="精品传奇精品66网站_传奇复古版本_精品传奇官网">
+<meta property="og:description" content="专注复古传奇的官方平台，精品传奇版本、开区资讯与玩法解析一站获取。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1b3a57;
+  --accent:#c98a2b;
+  --accent-soft:#f2d9a8;
+  --ink:#1f2b33;
+  --ink-2:#44535e;
+  --line:#d9e1e8;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,58,87,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);outline:none;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep);margin:0 0 .5em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.1rem,2.4vw,1.45rem);
+  font-weight:800;color:var(--brand-deep);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:8px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+nav a:hover,nav a:focus{background:#e8f0f7;color:var(--brand-deep);}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  nav{display:none;width:100%;}
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0;}
+  nav a{padding:.65rem .9rem;background:#f0f4f8;}
+  .navbar{flex-wrap:wrap;}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1b3a57 0%,#2f5d8a 55%,#3d6f9c 100%);
+  color:#eaf2f8;padding:clamp(2.2rem,6vw,4.5rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:620px;
+  background:radial-gradient(circle,rgba(201,138,43,.32),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,3rem);align-items:center;position:relative;z-index:2;}
+.hero h1{color:#fff;font-size:clamp(1.6rem,4.2vw,2.6rem);margin-bottom:.6rem;}
+.hero p{color:#d5e3ef;font-size:clamp(.98rem,1.5vw,1.08rem);max-width:46ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem;padding:0;list-style:none;}
+.hero-tags li{
+  border:1px solid rgba(234,242,248,.4);border-radius:999px;padding:.22rem .8rem;font-size:.85rem;color:#e6eef6;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.7rem 1.5rem;border-radius:10px;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#20160a;}
+.btn-primary:hover,.btn-primary:focus{background:#e0a344;color:#1a1206;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.22);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(4px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card figcaption{font-size:.86rem;color:#cfe0ee;margin-top:.6rem;}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0;}
+.section-head{max-width:62ch;margin-bottom:1.6rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.3rem,2.8vw,1.85rem);}
+.section-head p{color:var(--ink-2);margin:0;}
+
+.alt{background:#eef3f8;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 1px 2px rgba(27,58,87,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9cde0;}
+.card h3{font-size:1.08rem;margin-bottom:.4rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem;}
+.card .meta{font-size:.8rem;color:#6b7c88;margin-top:.7rem;}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.toolbar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font:inherit;background:#fff;color:var(--ink);
+}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  cursor:pointer;font:inherit;font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{color:#6b7c88;font-size:.92rem;padding:.6rem 0;}
+
+/* version list */
+.version-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;transition:.22s;
+}
+.version-item:hover{box-shadow:var(--shadow);border-color:#b9cde0;transform:translateY(-3px);}
+.version-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;}
+.version-item h3{margin:0 0 .3rem;font-size:1.05rem;}
+.version-item p{margin:0 0 .6rem;font-size:.93rem;color:var(--ink-2);}
+.vlist{display:grid;gap:1rem;}
+@media (max-width:560px){
+  .version-item{grid-template-columns:1fr;}
+}
+
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.32rem .85rem;font:inherit;font-size:.82rem;font-weight:600;color:var(--ink-2);
+  transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#6b4708;}
+.act.like.on{background:#e2edf7;border-color:var(--brand);color:var(--brand-deep);}
+
+/* faq */
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:800;flex:0 0 auto;}
+details.faq[open] summary::after{content:"－";}
+details.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.94rem;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem .6rem;}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr);}}
+
+/* footer */
+footer.site{
+  background:var(--brand-deep);color:#cadceb;padding:2.4rem 0 1.4rem;margin-top:0;
+}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+footer.site a{color:#cadceb;}
+footer.site a:hover{color:var(--accent-soft);}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{margin-bottom:.4rem;font-size:.9rem;}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#a9c1d6;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;}
+@media (max-width:768px){.foot-grid{grid-template-columns:1fr;}}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+#top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#top.show{opacity:1;pointer-events:auto;}
+#top:hover{background:var(--accent);color:#1a1206;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>精品传奇精品66网站</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">平台简介</a></li>
+        <li><a href="#versions">版本一览</a></li>
+        <li><a href="#features">玩法特色</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="intro">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>精品传奇精品66网站，复古耐玩的传奇世界</h1>
+        <p>精品传奇精品66网站专注复古传奇体验，汇集稳定长久的版本介绍、开区资讯与玩法解析。我们相信一款好传奇应当节奏克制、数值清晰、社交真实，因此每一处设定都围绕“耐玩”二字打磨。</p>
+        <ul class="hero-tags">
+          <li>复古版本</li>
+          <li>长久稳定</li>
+          <li>公平数值</li>
+          <li>行会社交</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#versions">查看版本一览</a>
+          <a class="btn btn-ghost" href="#features">了解玩法特色</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/jingpin66-hero/720/450" alt="精品传奇复古场景中的玩家集结画面" loading="lazy">
+        <figcaption>经典场景重现，集结与攻城的节奏依旧熟悉。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2>我们如何理解“精品传奇”</h2>
+        <p>精品传奇不是简单的复刻，而是在经典骨架上做减法：去掉冗杂堆叠的养成线，保留最有味道的战斗与社交。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>数值克制，成长看得见</h3>
+          <p>精品66网站对版本数值保持耐心，装备提升落在玩家可感知的区间内。不靠夸张的爆率刺激，而是让每一次掉落都有分量，让中期与后期同样值得投入。</p>
+        </article>
+        <article class="card">
+          <h3>社交真实，行会有温度</h3>
+          <p>复古传奇的魅力在于组队与行会。精品传奇鼓励玩家自发组织活动，无论是深夜的野图练级还是周末的攻城，人与人之间的默契才是长久留存的理由。</p>
+        </article>
+        <article class="card">
+          <h3>节奏稳定，长期在线</h3>
+          <p>我们关注的不是短期热度，而是版本能否连续运转数月依然有人气。精品传奇在开区间隔、资源分配、活动频率上都做了长线规划，避免套路化消耗。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="versions">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Versions</span>
+        <h2>精品传奇版本一览</h2>
+        <p>按版本气质分类检索，快速找到适合自己的那一个。点击标签筛选，或在搜索框中输入关键字。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="搜索版本名称或特色，如：复古、攻沙、怀旧" aria-label="搜索版本">
+        <button class="tag-btn active" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="复古">复古</button>
+        <button class="tag-btn" data-tag="攻沙">攻沙</button>
+        <button class="tag-btn" data-tag="怀旧">怀旧</button>
+        <button class="tag-btn" data-tag="轻变">轻变</button>
+      </div>
+
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的版本，请更换关键词或切换标签。</p>
+
+      <div class="vlist" id="vlist">
+        <article class="version-item" data-tags="复古 怀旧">
+          <img src="https://picsum.photos/seed/jp66-v1/400/300" alt="精品传奇复古怀旧版本的角色与装备界面" loading="lazy">
+          <div>
+            <h3>初心复古版</h3>
+            <p>三职业经典设定，装备掉率按档位分布，适合喜欢慢节奏积累的玩家。开区后以行会互助为主，野图争夺温和。</p>
+            <div class="actions">
+              <button class="act like" data-count="128">♥ 点赞 <span>128</span></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="version-item" data-tags="攻沙 复古">
+          <img src="https://picsum.photos/seed/jp66-v2/400/300" alt="精品传奇攻沙场景下的行会集结与城墙" loading="lazy">
+          <div>
+            <h3>沙城争锋版</h3>
+            <p>以攻城战为核心节奏，行会动员与战术配合权重高。日常任务轻量，方便上班族在固定时段参与大型活动。</p>
+            <div class="actions">
+              <button class="act like" data-count="96">♥ 点赞 <span>96</span></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="version-item" data-tags="怀旧">
+          <img src="https://picsum.photos/seed/jp66-v3/400/300" alt="精品传奇怀旧版本中的老城镇与铁匠铺" loading="lazy">
+          <div>
+            <h3>旧城记忆版</h3>
+            <p>地图与任务线贴近早期记忆，界面简洁不干扰操作。适合想要重温旧时社交氛围、和老友一起慢玩的玩家。</p>
+            <div class="actions">
+              <button class="act like" data-count="74">♥ 点赞 <span>74</span></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="version-item" data-tags="轻变 攻沙">
+          <img src="https://picsum.photos/seed/jp66-v4/400/300" alt="精品传奇轻变版本中的技能光效与战斗画面" loading="lazy">
+          <div>
+            <h3>轻变节奏版</h3>
+            <p>在复古框架上适度提速，成长曲线更紧凑，但仍保留装备价值的层次感。适合时间有限但追求参与感的玩家。</p>
+            <div class="actions">
+              <button class="act like" data-count="61">♥ 点赞 <span>61</span></button>
+              <button class="act fav">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Gameplay</span>
+        <h2>精品传奇的玩法特色</h2>
+        <p>从职业平衡到资源获取，从团队协作到交易秩序，以下五个维度构成了精品传奇的基本体验。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>职业平衡与定位</h3>
+          <p>三职业各有不可替代的位置，单挑与团队各有优势。精品传奇通过技能冷却与装备权重的微调，让职业之间形成相互牵制，而不是出现单一压制。</p>
+        </article>
+        <article class="card">
+          <h3>装备与掉落逻辑</h3>
+          <p>装备按等级分层，稀有度与获取难度正相关。精品66网站强调“可预期”，玩家能够通过公开的规则判断获取路径，减少无效投入与盲目刷图。</p>
+        </article>
+        <article class="card">
+          <h3>行会与团队协作</h3>
+          <p>行会不只是聊天窗口，它承担着资源调度和活动组织。精品传奇鼓励行会内部明确分工，让新手有引导、老玩家有舞台，形成稳定的社交结构。</p>
+        </article>
+        <article class="card">
+          <h3>交易与经济秩序</h3>
+          <p>自由交易是复古传奇的重要乐趣。精品传奇关注物价曲线的稳定，通过控制产出节奏与回收手段，避免短期膨胀带来的体验崩塌。</p>
+        </article>
+        <article class="card">
+          <h3>活动与开区规划</h3>
+          <p>活动讲究密度而非数量，避免玩家被日常任务绑住。精品传奇的开区时间间隔经过测算，保证新旧版本都能获得合理的人气分配。</p>
+        </article>
+        <article class="card">
+          <h3>新手引导与留存</h3>
+          <p>面向新玩家提供轻量引导，不打扰探索乐趣。精品传奇希望每一位刚进入传奇世界的人都能在半天内找到自己的节奏和目标。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Data</span>
+        <h2>平台运行数据参考</h2>
+        <p>以下数据用于说明精品传奇精品66网站的整体节奏与社区活跃度，随版本推进持续更新。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12</b><span>在运版本数量</span></div>
+        <div class="stat"><b>38,600+</b><span>社区注册玩家</span></div>
+        <div class="stat"><b>96%</b><span>版本稳定运行率</span></div>
+        <div class="stat"><b>24h</b><span>技术支持响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2>精品传奇资讯与解析</h2>
+        <p>版本动态、玩法观察与社区话题，帮助你更清楚地了解精品传奇的走向。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>复古版本的长期价值</h3>
+          <p>为什么一些老旧设定依然留得住人？本文从数值成长、社交成本和情绪反馈三个角度，解析复古传奇耐玩的底层原因。</p>
+          <p class="meta">2026年12月 · 版本解析</p>
+        </article>
+        <article class="card">
+          <h3>攻城战的节奏与动员</h3>
+          <p>攻城战不只是人数比拼，更是时间管理与信息传递。从行会集结到路线选择，分享精品传奇里经过验证的实战经验。</p>
+          <p class="meta">2026年12月 · 玩法观察</p>
+        </article>
+        <article class="card">
+          <h3>轻变版本如何保住手感</h3>
+          <p>提速不等于失衡。精品传奇在轻变方向上坚持保留装备层次与操作反馈，让节奏更快的同时依旧有策略空间。</p>
+          <p class="meta">2026年11月 · 设计笔记</p>
+        </article>
+        <article class="card">
+          <h3>新手前三天的路线建议</h3>
+          <p>进入传奇世界后的前三天最关键。合理安排练级、装备与行会选择，能显著减少走弯路带来的挫败感。</p>
+          <p class="meta">2026年11月 · 新手指南</p>
+        </article>
+        <article class="card">
+          <h3>交易秩序为何值得维护</h3>
+          <p>自由交易带来活力，也需要规则意识。了解精品传奇的经济循环逻辑，有助于玩家做出更理性的资源决策。</p>
+          <p class="meta">2026年10月 · 社区话题</p>
+        </article>
+        <article class="card">
+          <h3>行会文化的形成过程</h3>
+          <p>从临时组队到稳定行会，需要一个清晰的共同目标。精品传奇的社区实践中，出现了不少值得借鉴的协作经验。</p>
+          <p class="meta">2026年10月 · 社区话题</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于精品传奇的常见问题</h2>
+        <p>整理玩家问得最多的疑问，点击即可展开查看。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>精品传奇精品66网站提供哪些内容？</summary>
+        <p>主要提供版本介绍、玩法解析、开区资讯与社区话题。你可以按气质标签筛选版本，也可以搜索具体特色，快速比对不同复古版本的节奏差异。</p>
+      </details>
+      <details class="faq">
+        <summary>复古版本和轻变版本该怎么选？</summary>
+        <p>如果更看慢节奏积累与长期目标，复古版更合适；如果可投入时间有限，希望更快进入核心战斗，轻变版在保留装备层次的前提下更值得考虑。</p>
+      </details>
+      <details class="faq">
+        <summary>新手进入传奇世界容易迷路怎么办？</summary>
+        <p>建议先完成轻量引导，再选择一个人气适中的行会。精品传奇重视对新人的引导，版本内也提供清晰的成长路线提示。</p>
+      </details>
+      <details class="faq">
+        <summary>如何判断一个版本是否适合长期玩？</summary>
+        <p>可以观察资源产出的节奏、活动密度以及行会活跃度。数值克制、活动不过度密集、行会能持续组织活动的版本，通常更有长期留存的可能。</p>
+      </details>
+      <details class="faq">
+        <summary>交易与装备获取有没有公开规则？</summary>
+        <p>精品66网站主张规则透明，装备稀有度与获取路径均在版本说明中列出。玩家可依据公开信息判断投入方向，减少盲目尝试。</p>
+      </details>
+
+      <div class="actions" style="margin-top:1.2rem">
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" id="topBtn" style="background:#fff;color:var(--brand-deep);border:1px solid var(--line)">返回顶部</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>精品传奇精品66网站</h3>
+        <p style="font-size:.9rem;margin:0;color:#b7cddf">专注复古传奇体验的官方平台，提供版本介绍、玩法解析与社区资讯，帮助玩家在精品传奇中找到属于自己的节奏。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#versions">版本一览</a></li>
+          <li><a href="#features">玩法特色</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于内容</h3>
+        <ul>
+          <li>复古版本解析</li>
+          <li>轻变节奏说明</li>
+          <li>行会协作经验</li>
+          <li>交易秩序观察</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 精品传奇精品66网站 · 保留所有权利</span>
+      <span>本站内容为游戏文化与玩法介绍，仅供了解参考</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="top" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"精品传奇精品66网站",
+  "alternateName":"精品传奇",
+  "url":"https://www.jingpin66.example/",
+  "description":"精品传奇精品66网站是专注复古传奇的官方平台，提供精品传奇版本介绍、开区资讯、玩法解析与玩家社区。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"精品传奇精品66网站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        if(window.innerWidth<=768){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+      });
+    });
+  }
+
+  // toast
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tTimer);tTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // filter
+  var items=Array.prototype.slice.call(document.querySelectorAll('.version-item'));
+  var search=document.getElementById('search');
+  var tagBtns=document.querySelectorAll('.tag-btn');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var tags=it.getAttribute('data-tags')||'';
+      var text=(it.textContent||'').toLowerCase();
+      var tagOk=(currentTag==='all')||tags.indexOf(currentTag)>-1;
+      var qOk=(!q)||text.indexOf(q)>-1;
+      var ok=tagOk&&qOk;
+      it.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyNote.hidden=shown!==0;
+  }
+  if(search){
+    search.addEventListener('input',applyFilter);
+  }
+  tagBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      tagBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      currentTag=b.getAttribute('data-tag');
+      applyFilter();
+      showToast('已筛选：'+b.textContent);
+    });
+  });
+
+  // like
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    var span=btn.querySelector('span');
+    var base=parseInt(btn.getAttribute('data-count'),10)||0;
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      span.textContent=on?(base+1):base;
+      showToast(on?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  // fav
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已移除收藏');
+    });
+  });
+
+  // copy link
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  // back to top
+  var topBtn=document.getElementById('top');
+  var footerTop=document.getElementById('topBtn');
+  function scrollTop(){window.scrollTo({top:0,behavior:'smooth'});}
+  topBtn.addEventListener('click',scrollTop);
+  if(footerTop)footerTop.addEventListener('click',scrollTop);
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
