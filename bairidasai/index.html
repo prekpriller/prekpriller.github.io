@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>百日大赛每日大赛_百日竞赛每日打卡_百天成长挑战赛</title>
+<meta name="description" content="百日大赛每日大赛官方站，提供百日挑战赛赛程、每日大赛榜单、百日竞赛报名与打卡指南，助力百天成长挑战赛坚持到底。">
+<meta name="keywords" content="百日大赛,每日大赛,百日竞赛,百日挑战赛,百天成长挑战赛,每日打卡">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="百日大赛每日大赛_百日竞赛每日打卡_百天成长挑战赛">
+<meta property="og:description" content="百日大赛每日大赛官方站，提供百日挑战赛赛程、每日大赛榜单、百日竞赛报名与打卡指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "百日大赛",
+  "alternateName": "百日大赛每日大赛",
+  "url": "https://www.example.com/",
+  "description": "百日大赛每日大赛官方站点，发布百日挑战赛赛程、每日大赛榜单与百日竞赛报名信息。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "百日大赛组委会",
+    "url": "https://www.example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#1f3a93;
+  --primary-deep:#152a6b;
+  --accent:#e4552d;
+  --accent-soft:#fdece6;
+  --teal:#0f8b8d;
+  --ink:#1c2430;
+  --ink-soft:#4a5568;
+  --line:#dfe4ec;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,40,80,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;position:relative;}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary);display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+}
+.logo .badge{
+  width:1.9rem;height:1.9rem;border-radius:9px;
+  background:linear-gradient(140deg,var(--primary),var(--teal));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav{margin-left:auto;}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;transition:.2s;
+}
+.nav a:hover,.nav a:focus,.nav a.active{background:var(--accent-soft);color:var(--accent);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--primary);color:#fff;
+  border:0;border-radius:10px;padding:.5rem .75rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(155deg,#1f3a93 0%,#2c56c4 45%,#0f8b8d 100%);
+  color:#fff;padding:3.4rem 0 3.8rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;
+  border-radius:50%;background:rgba(255,255,255,.07);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.6rem,4.4vw,2.7rem);line-height:1.25;margin:0 0 .9rem;}
+.hero h1 .thin{display:block;font-size:.55em;font-weight:500;opacity:.92;margin-top:.5rem;}
+.hero p{color:rgba(255,255,255,.9);margin:0 0 1.4rem;font-size:1.02rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.4rem;border-radius:999px;font-weight:700;font-size:.97rem;
+  border:2px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(228,85,45,.35);}
+.btn-primary:hover,.btn-primary:focus{background:#c9431d;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--primary);}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(4px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;font-weight:700;letter-spacing:.04em;}
+.hero-stat{display:flex;justify-content:space-between;align-items:baseline;padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.28);font-size:.92rem;}
+.hero-stat:last-child{border-bottom:0;}
+.hero-stat strong{font-size:1.3rem;color:#ffd7c7;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.3rem,2.6vw,1.75rem);margin:0 0 .5rem;position:relative;display:inline-block;
+}
+.section-head h2::after{
+  content:"";display:block;width:3rem;height:4px;border-radius:2px;background:var(--accent);margin-top:.5rem;
+}
+.section-head p{color:var(--ink-soft);margin:.6rem 0 0;max-width:46em;}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(24,40,80,.14);}
+.card h3{margin:.1rem 0 .6rem;font-size:1.06rem;}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.card .kicker{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.06em;
+  color:var(--teal);background:#e6f5f5;padding:.15rem .55rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.94rem;}
+caption{text-align:left;padding:1rem 1.1rem .5rem;font-weight:700;color:var(--ink);}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:#eef2fb;color:var(--primary-deep);font-size:.88rem;}
+tbody tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#f9fbff;}
+.pill{display:inline-block;padding:.12rem .55rem;border-radius:999px;font-size:.78rem;font-weight:700;}
+.pill-blue{background:#e6edff;color:var(--primary);}
+.pill-orange{background:var(--accent-soft);color:var(--accent);}
+.pill-green{background:#e3f6ef;color:#0c7a52;}
+
+/* leaderboard */
+.board-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:1.4rem;align-items:start;}
+.board{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);}
+.board-tools{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem;align-items:center;}
+.search{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;font-family:inherit;color:var(--ink);background:#fbfcfe;
+}
+.search:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(31,58,147,.14);}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .8rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.tag:hover{border-color:var(--primary);color:var(--primary);}
+.tag.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+.board-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.board-list li{
+  display:flex;gap:.8rem;align-items:center;padding:.7rem .8rem;border-radius:11px;
+  border:1px solid var(--line);background:#fbfcfe;transition:.2s;
+}
+.board-list li:hover{border-color:var(--primary);background:#f4f7ff;}
+.rank{
+  flex:0 0 2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:#e6edff;color:var(--primary);
+}
+.rank.top{background:var(--accent);color:#fff;}
+.board-main{flex:1;min-width:0;}
+.board-main strong{display:block;font-size:.97rem;}
+.board-main span{font-size:.83rem;color:var(--ink-soft);}
+.board-side{display:flex;align-items:center;gap:.5rem;flex-shrink:0;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .7rem;
+  font-size:.84rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;gap:.3rem;align-items:center;
+  transition:.18s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.empty{color:var(--ink-soft);font-size:.93rem;padding:1rem 0;}
+.aside-box{background:linear-gradient(160deg,#1f3a93,#0f8b8d);color:#fff;border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);}
+.aside-box h3{margin:.1rem 0 .7rem;font-size:1.05rem;}
+.aside-box p{color:rgba(255,255,255,.9);font-size:.93rem;margin:0 0 1rem;}
+.aside-box ul{margin:0;padding-left:1.1rem;font-size:.92rem;color:rgba(255,255,255,.92);}
+.aside-box li{margin-bottom:.4rem;}
+
+/* steps */
+.steps{counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.2rem 1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--primary);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;}
+.step p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--primary);}
+.faq-q .chev{transition:transform .22s;color:var(--accent);font-weight:700;}
+.faq-item.open .chev{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem;}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+
+/* story */
+.story-layout{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;}
+.story-media img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);}
+.story-text h3{margin:.2rem 0 .6rem;font-size:1.15rem;}
+.story-text p{color:var(--ink-soft);font-size:.96rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(150deg,#152a6b,#1f3a93);color:#fff;border-radius:20px;
+  padding:2.4rem 1.8rem;text-align:center;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.25rem,2.6vw,1.7rem);}
+.cta p{color:rgba(255,255,255,.88);margin:0 auto 1.4rem;max-width:40em;}
+.cta .btn-ghost:hover{background:#fff;color:var(--primary);}
+
+/* footer */
+.site-footer{background:#101a33;color:#c6cfe0;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;line-height:1.7;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#c6cfe0;}
+.site-footer a:hover,.site-footer a:focus{color:#ffb79f;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.6rem;padding-top:1rem;
+  font-size:.84rem;color:#8a97b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* utilities */
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,58,147,.4);
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.back-top.show{opacity:1;visibility:visible;}
+.back-top:hover{background:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1c2430;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:.25s;z-index:90;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,51,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:420px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.1rem;}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem;}
+.modal input{
+  width:100%;padding:.65rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  font-family:inherit;margin-bottom:.8rem;
+}
+.modal input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(31,58,147,.14);}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+.btn-sm{padding:.55rem 1.1rem;font-size:.9rem;}
+.btn-line{background:#fff;border:2px solid var(--line);color:var(--ink-soft);}
+.btn-line:hover{border-color:var(--primary);color:var(--primary);}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .board-layout{grid-template-columns:1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(24,40,80,.12);display:none;padding:.6rem .9rem 1rem;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;}
+  .nav a{padding:.7rem .8rem;font-size:1rem;}
+  .hero{padding:2.4rem 0 2.8rem;}
+  .grid-3,.grid-2,.story-layout{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .board-side{flex-direction:column;align-items:flex-end;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="badge">百</span>百日大赛</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">赛事简介</a></li>
+        <li><a href="#schedule">百日赛程</a></li>
+        <li><a href="#board">每日大赛榜</a></li>
+        <li><a href="#guide">参赛指南</a></li>
+        <li><a href="#story">成长故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">百日大赛
+          <span class="thin">每日大赛打卡 · 百日竞赛全程陪跑 · 百天成长挑战赛</span>
+        </h1>
+        <p>100 天，100 次自我对齐。百日大赛以“每日大赛”为节奏，把一次漫长挑战拆解成每天可见的小胜利：今天完成一次打卡，明天再进一步，坚持的力量会在第 100 天准时兑现。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" data-open="signup">立即报名百日竞赛</button>
+          <a class="btn btn-ghost" href="#board">查看每日大赛榜</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="百日大赛关键数据">
+        <h2>本届百日大赛概览</h2>
+        <div class="hero-stat"><span>挑战周期</span><strong>100 天</strong></div>
+        <div class="hero-stat"><span>每日大赛场次</span><strong>100 场</strong></div>
+        <div class="hero-stat"><span>在册参赛者</span><strong>12,486</strong></div>
+        <div class="hero-stat"><span>百日完赛率</span><strong>68.4%</strong></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="aboutTitle">百日大赛是什么</h2>
+        <p>百日大赛不是一场冲刺，而是一套把长期目标拆成每日行动的比赛机制。我们用“百日挑战赛”的赛制，让每一位参赛者在连续一百天里完成清晰的每日任务，用积分、榜单与阶段勋章把进步变得可衡量。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="kicker">赛制核心</span>
+          <h3>每日大赛，一天一场</h3>
+          <p>每个自然日开放一场每日大赛，参赛者当天完成任务即可获得基础积分与连续打卡加成。百日竞赛不设复杂门槛，重要的是“今天有没有来”。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">阶段设计</span>
+          <h3>百日挑战赛三阶段</h3>
+          <p>第 1—30 天为适应期，重在建立稳定节奏；第 31—70 天为强化期，加入难度梯度；第 71—100 天为冲刺期，用积分倍率奖励突破。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">榜单透明</span>
+          <h3>每日大赛榜实时更新</h3>
+          <p>榜单只统计公开打卡数据，每天 22:00 结算，次日 09:00 更新排名。参赛者可随时查看自己的排名变化，判断当前节奏是否合理。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">成长记录</span>
+          <h3>百天成长挑战赛档案</h3>
+          <p>系统为每位参赛者生成百天成长挑战赛档案，记录连续天数、任务完成度与阶段评语，结束后可一键导出，作为阶段性成果凭证。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">社群陪跑</span>
+          <h3>百日竞赛互助小组</h3>
+          <p>以 12 人为一组匹配同进度队友，组内每日互相确认打卡，连续 30 天全组满勤即可解锁团队积分加成，让坚持不再孤单。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">公开监督</span>
+          <h3>请假与补卡规则</h3>
+          <p>每位参赛者在整个百日大赛期间拥有 3 次“合理请假”额度，可在连续打卡中断时保住连续天数，但积分当天不计入榜单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="scheduleTitle">百日挑战赛赛程安排</h2>
+        <p>本届百日大赛自即日起开放报名，赛程共 100 天，分为三个阶段。以下为各阶段任务重点、结算节奏与激励设置。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>百日大赛三阶段赛程一览</caption>
+          <thead>
+            <tr>
+              <th scope="col">阶段</th>
+              <th scope="col">天数</th>
+              <th scope="col">每日大赛重点</th>
+              <th scope="col">积分规则</th>
+              <th scope="col">阶段激励</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="pill pill-blue">适应期</span></td>
+              <td>第 1—30 天</td>
+              <td>基础任务 + 打卡习惯建立</td>
+              <td>每日 10 分，连续 7 天额外 20 分</td>
+              <td>适应期勋章</td>
+            </tr>
+            <tr>
+              <td><span class="pill pill-orange">强化期</span></td>
+              <td>第 31—70 天</td>
+              <td>进阶任务 + 难度梯度提升</td>
+              <td>每日 15 分，连续 14 天额外 60 分</td>
+              <td>强化期勋章 + 组内排名</td>
+            </tr>
+            <tr>
+              <td><span class="pill pill-green">冲刺期</span></td>
+              <td>第 71—100 天</td>
+              <td>综合任务 + 团队协作任务</td>
+              <td>每日 20 分，积分 1.5 倍结算</td>
+              <td>百日完赛证书与总榜评奖</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.2rem;">
+        <article class="card">
+          <span class="kicker">每日节奏</span>
+          <h3>一天之中的四个节点</h3>
+          <p>08:00 发布当日赛题，12:00 开放提交，20:00 提醒未完成者，22:00 当日结算。稳定的节奏让百日竞赛更容易融入日常工作与学习安排。</p>
+        </article>
+        <article class="card">
+          <span class="kicker">评奖方式</span>
+          <h3>总榜与完赛双线评定</h3>
+          <p>总榜依据百日积分与连续天数加权计算；完赛评定只看是否完成不少于 90 个每日大赛任务。百日大赛希望奖励坚持，而不是只奖励速度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="board" aria-labelledby="boardTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="boardTitle">每日大赛榜单</h2>
+        <p>榜单展示当前周期内连续打卡表现突出的参赛者。可通过搜索姓名或使用标签筛选查看不同赛道的每日大赛排名，点击爱心可为选手加油。</p>
+      </div>
+      <div class="board-layout">
+        <div class="board">
+          <div class="board-tools">
+            <label for="boardSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索参赛者</label>
+            <input class="search" id="boardSearch" type="search" placeholder="搜索参赛者姓名或赛道，如“晨读”“跑步”" autocomplete="off">
+            <div class="tags" id="boardTags" role="group" aria-label="赛道筛选">
+              <button class="tag active" type="button" data-tag="all">全部</button>
+              <button class="tag" type="button" data-tag="学习">学习</button>
+              <button class="tag" type="button" data-tag="运动">运动</button>
+              <button class="tag" type="button" data-tag="创作">创作</button>
+              <button class="tag" type="button" data-tag="公益">公益</button>
+            </div>
+          </div>
+          <ul class="board-list" id="boardList" aria-live="polite"></ul>
+          <p class="empty" id="boardEmpty" hidden>没有找到匹配的参赛者，试试更换关键词或切换赛道标签。</p>
+        </div>
+        <aside class="aside-box" aria-label="每日大赛打卡建议">
+          <h3>今日打卡小贴士</h3>
+          <p>连续打卡的第 21 天往往是坚持的分水岭。把每日大赛任务放在一天中固定的时间段完成，成功率会明显提升。</p>
+          <ul>
+            <li>提前一晚准备好次日任务材料</li>
+            <li>把每日大赛列入日程提醒</li>
+            <li>连续 7 天后主动降低任务难度，避免透支</li>
+            <li>与同组队友约定相互确认时间</li>
+          </ul>
+        </aside>
+      </div>
+      <div style="margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.7rem;">
+        <button class="btn btn-primary btn-sm" type="button" data-open="signup">我要参加百日大赛</button>
+        <button class="btn btn-line btn-sm" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn btn-line btn-sm" type="button" data-open="report">举报/反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guideTitle">百日竞赛参赛指南</h2>
+        <p>从报名到完赛，四步走完整个百天成长挑战赛流程。每一步都尽量简单，让你把注意力留给真正的每日行动。</p>
+      </div>
+      <div class="grid grid-2 steps">
+        <article class="step">
+          <h3>选择赛道并报名</h3>
+          <p>在报名入口选择学习、运动、创作、公益等赛道，填写参赛名与每日可投入时长。报名成功后即刻获得首场每日大赛任务。</p>
+        </article>
+        <article class="step">
+          <h3>完成每日大赛打卡</h3>
+          <p>每天 08:00 查看当日任务，完成后在 22:00 前提交打卡记录。系统会自动校验完成度并发放积分，连续打卡获得额外加成。</p>
+        </article>
+        <article class="step">
+          <h3>加入百日竞赛小组</h3>
+          <p>参赛第 3 天起可加入同进度小组。组内每日互相确认打卡，团队满勤可解锁集体加分，也能获得阶段评语与经验复盘。</p>
+        </article>
+        <article class="step">
+          <h3>领取决赛勋章与档案</h3>
+          <p>完成 90 天以上每日大赛任务即视为完赛，可领取百日完赛证书、百天成长挑战赛档案与下届赛事优先报名资格。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="storyTitle">百日大赛成长故事</h2>
+        <p>每一届百日挑战赛都会留下值得回看的故事。以下是本届参赛者在每日大赛中记录下的真实阶段感受。</p>
+      </div>
+      <div class="story-layout">
+        <figure class="story-media">
+          <img src="https://picsum.photos/seed/bairi100/900/620" alt="参赛者在百日大赛期间进行每日大赛任务打卡，桌面摆放任务清单与计时器" loading="lazy" width="900" height="620">
+        </figure>
+        <div class="story-text">
+          <h3>“第 47 天，我才真正理解每日大赛”</h3>
+          <p>来自学习赛道的陈同学记录：前两周靠热情推进，第三周开始疲惫，直到加入百日竞赛小组才重新稳住节奏。她把每日大赛任务切成 40 分钟一段，连续 30 天没有中断，强化期结束时积分进入小组前三。</p>
+          <p>运动赛道的李同学则用“低门槛起步”的方式完成百天成长挑战赛：前 30 天每天只要求 20 分钟运动，适应期结束后再逐步加压。她说，百日大赛最难得的地方不是难度，而是把“今天也要来”变成习惯。</p>
+          <p>创作赛道的参赛者在冲刺期组建了三人互相点评小组，每周交换一次作品复盘。她们在第 100 天集体完赛，并把每日大赛记录整理成一本电子手册。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">百日大赛常见问题</h2>
+        <p>关于每日大赛、百日竞赛报名与打卡规则的常见疑问，集中回答如下。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">百日大赛需要每天投入多长时间？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>每日大赛任务按赛道设置时长，通常在 15 至 60 分钟之间。报名时可选择每日可投入时长，系统会匹配相应难度的任务，避免因负担过重中断百日竞赛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中途中断一次，还能继续参加百日挑战赛吗？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>可以。百日大赛允许使用合理请假额度保住连续天数；即使额度用完，也仍可继续参加后续的每日大赛并累积积分，只要完成不少于 90 天任务即可视为完赛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每日大赛榜单积分如何计算？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>积分由基础分、连续打卡加分与冲刺期倍率构成。榜单每日 22:00 结算，次日 09:00 更新，连续天数中断时连续加分会重新计算，基础分累计保持不变。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">百天成长挑战赛档案包含哪些内容？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>档案包含连续打卡天数、任务完成率、阶段评语、组内排名变化曲线与完赛证明。第一百天结算后自动生成，可在个人中心导出为文件保存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">参赛是否需要缴纳费用？<span class="chev">＋</span></button>
+          <div class="faq-a"><p>本届百日大赛基础赛程免费参与，每日大赛打卡、榜单查看与完赛证书均不收费。部分小组复盘活动按需自选，不参加不影响完赛评定。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">今天，就是百日大赛的第 1 天</h2>
+        <p>一百天后回看，你会感谢此刻点下报名的自己。带上你的目标，加入每日大赛，把百日挑战赛走成一段清晰的成长记录。</p>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;">
+          <button class="btn btn-primary" type="button" data-open="signup">报名百日竞赛</button>
+          <a class="btn btn-ghost" href="#schedule">查看完整赛程</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>百日大赛组委会</h3>
+        <p>百日大赛官方站点，长期发布每日大赛赛题、百日竞赛赛程与百天成长挑战赛资讯，为参与者提供稳定的每日打卡支持。</p>
+        <p>服务时间：每日 09:00—21:00</p>
+      </div>
+      <div>
+        <h3>赛事内容</h3>
+        <ul>
+          <li><a href="#about">赛事简介</a></li>
+          <li><a href="#schedule">百日赛程</a></li>
+          <li><a href="#board">每日大赛榜</a></li>
+          <li><a href="#guide">参赛指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参赛帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">打卡规则</a></li>
+          <li><a href="#board">积分说明</a></li>
+          <li><a href="#story">成长故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与监督</h3>
+        <ul>
+          <li><a href="#" data-open="report">举报与反馈</a></li>
+          <li><a href="#" data-open="signup">投稿与参赛入口</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 百日大赛每日大赛 保留所有权利</span>
+      <span>百日竞赛 · 百日挑战赛 · 百天成长挑战赛</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="signupModal" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+  <div class="modal">
+    <h3 id="signupTitle">报名百日大赛</h3>
+    <p>填写参赛名与意向赛道，我们将在当日为你生成第一场每日大赛任务。</p>
+    <label for="signupName" style="font-size:.88rem;color:#4a5568;">参赛名</label>
+    <input id="signupName" type="text" placeholder="例如：晨光跑者">
+    <label for="signupTrack" style="font-size:.88rem;color:#4a5568;">意向赛道</label>
+    <input id="signupTrack" type="text" placeholder="学习 / 运动 / 创作 / 公益">
+    <div class="modal-actions">
+      <button class="btn btn-line btn-sm" type="button" data-close>暂不报名</button>
+      <button class="btn btn-primary btn-sm" type="button" id="signupSubmit">提交报名</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">举报或反馈</h3>
+    <p>如发现每日大赛榜单异常或打卡记录有误，请简要描述问题，组委会将在两个工作日内核实。</p>
+    <label for="reportText" style="font-size:.88rem;color:#4a5568;">问题描述</label>
+    <input id="reportText" type="text" placeholder="请描述具体问题，例如某条目积分异常">
+    <div class="modal-actions">
+      <button class="btn btn-line btn-sm" type="button" data-close>取消</button>
+      <button class="btn btn-primary btn-sm" type="button" id="reportSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var siteNav = document.getElementById("siteNav");
+  navToggle.addEventListener("click", function(){
+    var open = siteNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  siteNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      siteNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll("a"));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute("href")); });
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = "#" + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle("active", a.getAttribute("href") === id);
+          });
+        }
+      });
+    }, {rootMargin:"-45% 0px -50% 0px"});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 每日大赛榜单数据 */
+  var boardData = [
+    {name:"林知远", track:"学习", days:96, streak:52, likes:214},
+    {name:"陈星禾", track:"学习", days:94, streak:41, likes:187},
+    {name:"苏晚", track:"运动", days:92, streak:63, likes:302},
+    {name:"李长风", track:"运动", days:90, streak:30, likes:156},
+    {name:"周予安", track:"创作", days:95, streak:47, likes:268},
+    {name:"何清越", track:"创作", days:91, streak:35, likes:143},
+    {name:"吴嘉树", track:"公益", days:88, streak:44, likes:199},
+    {name:"顾念", track:"公益", days:93, streak:58, likes:231},
+    {name:"郑一诺", track:"学习", days:89, streak:27, likes:118},
+    {name:"白芷", track:"创作", days:87, streak:39, likes:172}
+  ];
+
+  var boardList = document.getElementById("boardList");
+  var boardSearch = document.getElementById("boardSearch");
+  var boardEmpty = document.getElementById("boardEmpty");
+  var boardTags = document.getElementById("boardTags");
+  var activeTag = "all";
+  var likedMap = {};
+
+  function renderBoard(){
+    var kw = boardSearch.value.trim();
+    var filtered = boardData.filter(function(item){
+      var matchTag = activeTag === "all" || item.track === activeTag;
+      var matchKw = !kw || item.name.indexOf(kw) > -1 || item.track.indexOf(kw) > -1;
+      return matchTag && matchKw;
+    });
+    filtered.sort(function(a,b){ return b.days - a.days; });
+    boardList.innerHTML = "";
+    if(filtered.length === 0){
+      boardEmpty.hidden = false;
+      return;
+    }
+    boardEmpty.hidden = true;
+    filtered.forEach(function(item, idx){
+      var li = document.createElement("li");
+      var rankCls = idx === 0 ? "rank top" : "rank";
+      var liked = !!likedMap[item.name];
+      li.innerHTML =
+        '<span class="' + rankCls + '">' + (idx + 1) + '</span>' +
+        '<span class="board-main"><strong>' + item.name + '</strong>' +
+        '<span>' + item.track + '赛道 · 打卡 ' + item.days + ' 天 · 连续 ' + item.streak + ' 天</span></span>' +
+        '<span class="board-side">' +
+        '<button class="like-btn' + (liked ? " liked" : "") + '" type="button" data-name="' + item.name + '" aria-pressed="' + (liked ? "true" : "false") + '">' +
+        (liked ? '♥ 已加油 ' : '♡ 加油 ') + '<span>' + (item.likes + (liked ? 1 : 0)) + '</span></button>' +
+        '</span>';
+      boardList.appendChild(li);
+    });
+  }
+
+  boardList.addEventListener("click", function(e){
+    var btn = e.target.closest(".like-btn");
+    if(!btn) return;
+    var name = btn.getAttribute("data-name");
+    likedMap[name] = !likedMap[name];
+    renderBoard();
+    showToast(likedMap[name] ? "已为 " + name + " 加油" : "已取消加油");
+  });
+
+  boardSearch.addEventListener("input", renderBoard);
+  boardTags.addEventListener("click", function(e){
+    var btn = e.target.closest(".tag");
+    if(!btn) return;
+    activeTag = btn.getAttribute("data-tag");
+    Array.prototype.forEach.call(boardTags.querySelectorAll(".tag"), function(t){
+      t.classList.toggle("active", t === btn);
+    });
+    renderBoard();
+  });
+  renderBoard();
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById("faqList");
+  faqList.addEventListener("click", function(e){
+    var q = e.target.closest(".faq-q");
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains("open");
+    Array.prototype.forEach.call(faqList.querySelectorAll(".faq-item"), function(el){
+      el.classList.remove("open");
+      el.querySelector(".faq-q").setAttribute("aria-expanded","false");
+    });
+    if(!isOpen){
+      item.classList.add("open");
+      q.setAttribute("aria-expanded","true");
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 1900);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById("copyLink");
+  copyBtn.addEventListener("click", function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast("页面链接已复制");
+      }, function(){
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    }else{
+      showToast("复制失败，请手动复制地址栏链接");
+    }
+  });
+
+  /* 弹窗：报名 / 举报 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add("show");
+  }
+  function closeAllModals(){
+    Array.prototype.forEach.call(document.querySelectorAll(".modal-mask"), function(m){
+      m.classList.remove("show");
+    });
+  }
+  document.addEventListener("click", function(e){
+    var opener = e.target.closest("[data-open]");
+    if(opener){
+      e.preventDefault();
+      openModal(opener.getAttribute("data-open") === "signup" ? "signupModal" : "reportModal");
+      return;
+    }
+    if(e.target.closest("[data-close]") || e.target.classList.contains("modal-mask")){
+      closeAllModals();
+    }
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") closeAllModals();
+  });
+
+  document.getElementById("signupSubmit").addEventListener("click", function(){
+    var n = document.getElementById("signupName").value.trim();
+    var t = document.getElementById("signupTrack").value.trim();
+    if(!n){
+      showToast("请先填写参赛名");
+      return;
+    }
+    closeAllModals();
+    showToast("报名已提交：" + n + (t ? "（" + t + "赛道）" : "") + "，每日大赛任务已生成");
+    document.getElementById("signupName").value = "";
+    document.getElementById("signupTrack").value = "";
+  });
+
+  document.getElementById("reportSubmit").addEventListener("click", function(){
+    var v = document.getElementById("reportText").value.trim();
+    if(!v){
+      showToast("请填写问题描述");
+      return;
+    }
+    closeAllModals();
+    showToast("反馈已收到，组委会将尽快核实");
+    document.getElementById("reportText").value = "";
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById("backTop");
+  window.addEventListener("scroll", function(){
+    backTop.classList.toggle("show", window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
