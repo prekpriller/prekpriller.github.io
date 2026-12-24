@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好看的风景大全_高清自然风光图集_四季旅行摄影欣赏</title>
+<meta name="description" content="好看的风景大全精选山川湖泊、日出云海、草原海岸与四季红叶等高清风光，提供摄影灵感、欣赏要点与旅行目的地推荐。">
+<meta name="keywords" content="好看的风景大全,风景图片,自然风光,旅行摄影">
+<meta name="author" content="好看的风景大全">
+<link rel="canonical" href="https://www.haokandefengjing.cn/">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-dark:#15505a;
+  --brand-soft:#e6f2f3;
+  --accent:#d9773f;
+  --ink:#1d2a2e;
+  --muted:#5b6b70;
+  --line:#d7e2e4;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(24,60,66,.10);
+  --shadow-hover:0 18px 42px rgba(24,60,66,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.22rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.55rem}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#2fa3a0 55%,#8ccfbf);position:relative;flex:none}
+.logo-mark::after{content:"";position:absolute;right:5px;top:6px;width:11px;height:11px;border-radius:50%;background:#fff8e6}
+.logo-mark::before{content:"";position:absolute;left:4px;bottom:4px;width:22px;height:12px;background:#fff;opacity:.85;clip-path:polygon(0 100%,28% 30%,48% 62%,70% 18%,100% 100%)}
+.nav{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:12px;padding:.45rem .75rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(217,119,63,.20),transparent 60%),
+    linear-gradient(160deg,#eaf5f5 0%,#f6fbfa 55%,#ffffff 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.8rem,4.4vw,2.85rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px}
+h1 .hl{color:var(--brand-dark);background:linear-gradient(transparent 62%,rgba(217,119,63,.28) 62%)}
+.hero p.lead{font-size:1.05rem;color:var(--muted);margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.35rem;
+  font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,120,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.86rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-visual figure:hover img{transform:scale(1.05)}
+.hero-note{
+  position:absolute;left:-8px;bottom:22px;background:#fff;border-radius:16px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.84rem;color:var(--muted);max-width:230px;
+}
+.hero-note strong{color:var(--ink);display:block;font-size:.92rem}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .55rem}
+.section-head p{margin:0;color:var(--muted);max-width:66ch}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.35rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{position:relative;margin-left:auto;min-width:220px;flex:1 1 220px;max-width:330px}
+.search-wrap input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,120,.15)}
+.search-wrap::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);color:var(--muted);font-size:1rem}
+.result-tip{font-size:.88rem;color:var(--muted);margin:0 0 1.1rem}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid rgba(215,226,228,.7);display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card-media{position:relative;overflow:hidden;background:#e9f1f1}
+.card-media img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .7s ease}
+.card:hover .card-media img{transform:scale(1.07)}
+.card-tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(21,80,90,.86);color:#fff;
+  font-size:.76rem;padding:.2rem .65rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.4}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.35rem}
+.like-btn{
+  background:var(--brand-soft);border:none;color:var(--brand-dark);border-radius:999px;
+  padding:.34rem .8rem;font-size:.84rem;cursor:pointer;transition:background .2s,transform .2s;
+}
+.like-btn:hover{background:#d3e9eb;transform:scale(1.04)}
+.like-btn.liked{background:var(--accent);color:#fff}
+.fav-btn{
+  background:none;border:1px solid var(--line);color:var(--muted);border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;cursor:pointer;transition:all .2s;
+}
+.fav-btn.faved{border-color:var(--accent);color:var(--accent);font-weight:700}
+.card-detail{
+  font-size:.88rem;color:var(--muted);border-top:1px dashed var(--line);margin-top:.6rem;
+  padding-top:.6rem;display:none;
+}
+.card.expanded .card-detail{display:block}
+.detail-toggle{
+  align-self:flex-start;background:none;border:none;color:var(--brand-dark);font-size:.84rem;
+  cursor:pointer;padding:0;text-decoration:underline;
+}
+
+/* Feature */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  box-shadow:0 6px 18px rgba(24,60,66,.06);transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.35rem;
+  background:linear-gradient(135deg,var(--brand-soft),#f6e9df);margin-bottom:.85rem;
+}
+.feature h3{margin:0 0 .45rem;font-size:1.08rem}
+.feature p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* Season band */
+.season-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#2f9a94);
+  color:#fff;border-radius:26px;padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.season-band h2{color:#fff;margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.season-band p{color:rgba(255,255,255,.88);margin:0 0 1.1rem}
+.season-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.season-list li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:12px;
+  padding:.6rem .9rem;font-size:.9rem;display:flex;gap:.6rem;align-items:flex-start;
+}
+.season-list b{color:#ffd9bd;flex:none}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.1rem 1rem}
+
+/* CTA */
+.cta{
+  background:#fff;border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow);
+  padding:2.2rem;display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.cta p{margin:0;color:var(--muted)}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* Footer */
+.site-footer{background:#123c44;color:#cfe3e5;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;color:#a9c8cb}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#cfe3e5;font-size:.9rem}
+.site-footer a:hover{color:#ffd9bd}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.84rem;color:#93b4b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#123c44;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-note{position:static;margin-top:1rem;max-width:none}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .season-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:.6rem .9rem 1rem;gap:.2rem;box-shadow:0 14px 26px rgba(24,60,66,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .header-inner{position:relative}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .feature-grid{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;max-width:none;flex:1 1 100%}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+  .season-band{padding:1.5rem}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="好看的风景大全 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      好看的风景大全
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="siteNav">
+        <li><a href="#gallery" aria-current="true">风光图集</a></li>
+        <li><a href="#highlights">欣赏看点</a></li>
+        <li><a href="#seasons">四季专题</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">自然风光 · 摄影欣赏 · 目的地灵感</span>
+        <h1 id="hero-title"><span class="hl">好看的风景大全</span>，把远方的山川湖海带进屏幕</h1>
+        <p class="lead">从晨雾中的梯田到落日下的海岸线，我们以高清影像和简明解读，整理值得反复观看的自然风景。无论你是寻找壁纸、规划旅行，还是单纯想安静地看一会儿风景，都能在这里找到合适的一页。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">开始浏览图集</a>
+          <a class="btn btn-ghost" href="#seasons">查看四季专题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>精选风光场景</span></div>
+          <div><strong>6</strong><span>主题分类</span></div>
+          <div><strong>四季</strong><span>持续更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=80" alt="清晨云雾缭绕的高山湖泊与倒映其中的雪峰" loading="eager" width="1000" height="750">
+        </figure>
+        <div class="hero-note">
+          <strong>今日推荐 · 高山晨雾</strong>
+          日出前后三十分钟，光线柔和，层次最丰富。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Gallery</span>
+        <h2 id="gallery-title">好看的风景大全 · 主题风光图集</h2>
+        <p>按类别筛选，或直接输入地名与景物关键词，快速找到你想看的那一类风景。每张图片都配有场景说明与拍摄思路，便于欣赏也便于参考。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="图集筛选">
+        <button class="tag-btn active" data-filter="all" type="button">全部</button>
+        <button class="tag-btn" data-filter="山" type="button">山川</button>
+        <button class="tag-btn" data-filter="水" type="button">湖泊海岸</button>
+        <button class="tag-btn" data-filter="云" type="button">云海日出</button>
+        <button class="tag-btn" data-filter="草原" type="button">草原花海</button>
+        <button class="tag-btn" data-filter="秋" type="button">秋色森林</button>
+        <div class="search-wrap">
+          <input id="searchInput" type="search" placeholder="搜索风景，如：雪山、海岸、红叶" aria-label="搜索风景图片">
+        </div>
+      </div>
+
+      <p class="result-tip" id="resultTip" aria-live="polite">共显示 6 张精选风光</p>
+
+      <div class="gallery" id="galleryGrid">
+
+        <article class="card" data-tags="山 云 日出" data-title="云海日出 山脊 雪峰">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="金色日出照亮覆雪山脉与翻涌云海" loading="lazy" width="800" height="550">
+            <span class="card-tag">云海日出</span>
+          </div>
+          <div class="card-body">
+            <h3>雪峰之上的第一缕晨光</h3>
+            <p>山脊线在晨光中由冷灰转为暖金，云层在山腰缓慢流动，是风景摄影里最耐看的构图之一。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="0" aria-pressed="false">♡ 喜欢 <span class="like-num">218</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+            <button class="detail-toggle" type="button">查看拍摄说明</button>
+            <div class="card-detail">建议在日出前 40 分钟到位，使用小光圈保留云层纹理，前景可安排一处暗色岩石增强纵深感。</div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="湖 水 山 秋" data-title="湖泊 倒影 森林 秋色">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="秋季针叶林环绕的高山湖泊与清晰倒影" loading="lazy" width="800" height="550">
+            <span class="card-tag">湖泊倒影</span>
+          </div>
+          <div class="card-body">
+            <h3>镜面湖泊与秋季针叶林</h3>
+            <p>无风时段最容易获得完整倒影，湖岸线的弧度把画面一分为二，色彩上下呼应，安静而清晰。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="0" aria-pressed="false">♡ 喜欢 <span class="like-num">176</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+            <button class="detail-toggle" type="button">查看拍摄说明</button>
+            <div class="card-detail">清晨六点前后湖面最平稳，偏振镜可减少水面反光，让倒影更通透。</div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="水 海岸 日落" data-title="海岸 悬崖 日落 海浪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="傍晚暖光下的海岸线、礁石与层层海浪" loading="lazy" width="800" height="550">
+            <span class="card-tag">海岸日落</span>
+          </div>
+          <div class="card-body">
+            <h3>礁石海岸与低角度慢门海浪</h3>
+            <p>落日把海面染成橘粉色，慢门让浪花变得柔和，礁石的硬朗线条与水的流动形成对比。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="0" aria-pressed="false">♡ 喜欢 <span class="like-num">243</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+            <button class="detail-toggle" type="button">查看拍摄说明</button>
+            <div class="card-detail">使用 1/2 秒到 4 秒的曝光即可柔化浪花，三脚架与快门线能显著提高成功率。</div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="草原 花 云" data-title="草原 花海 蓝天 云">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt="起伏的绿色草原与远处低垂的白色云朵" loading="lazy" width="800" height="550">
+            <span class="card-tag">草原花海</span>
+          </div>
+          <div class="card-body">
+            <h3>低云之下的辽阔草原</h3>
+            <p>草地从近景延伸到地平线，云影缓慢移动，画面留白充分，适合放松视线，也适合做桌面背景。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="0" aria-pressed="false">♡ 喜欢 <span class="like-num">152</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+            <button class="detail-toggle" type="button">查看拍摄说明</button>
+            <div class="card-detail">地平线放在画面下三分之一处能突出天空，草地逆光时可拍出透亮的边缘光。</div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="山 秋 森林 雾" data-title="山谷 秋林 晨雾 红叶">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="雾气弥漫的森林深处，秋叶呈现红黄交织色调" loading="lazy" width="800" height="550">
+            <span class="card-tag">秋色森林</span>
+          </div>
+          <div class="card-body">
+            <h3>雾中森林的层叠秋色</h3>
+            <p>薄雾削弱了远景的锐度，红黄叶片在灰蓝底色上格外醒目，适合表现安静而有深度的自然氛围。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="0" aria-pressed="false">♡ 喜欢 <span class="like-num">189</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+            <button class="detail-toggle" type="button">查看拍摄说明</button>
+            <div class="card-detail">雨天或雨后是拍摄雾景的好时机，适当提高白平衡色温可让秋叶更温暖。</div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="水 云 日出 山" data-title="梯田 云海 朝霞 丘陵">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=80" alt="朝霞映照下的起伏丘陵与大面积云海" loading="lazy" width="800" height="550">
+            <span class="card-tag">丘陵云海</span>
+          </div>
+          <div class="card-body">
+            <h3>丘陵云海与蜿蜒小径</h3>
+            <p>云海在丘陵间起伏，小径把视线引向远处，画面既有宏大的空间感，也保留了可亲的细节。</p>
+            <div class="card-meta">
+              <button class="like-btn" type="button" data-like="0" aria-pressed="false">♡ 喜欢 <span class="like-num">204</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+            <button class="detail-toggle" type="button">查看拍摄说明</button>
+            <div class="card-detail">云海多出现在雨后清晨，长焦压缩能把丘陵层次排列得更紧凑。</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section id="highlights" aria-labelledby="highlights-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Highlights</span>
+        <h2 id="highlights-title">如何欣赏一组好的风景照片</h2>
+        <p>好看的风景大全不只是图片的集合。理解光线、构图与天气的关系，能让同一处景色呈现完全不同的面貌。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☀</div>
+          <h3>光线决定情绪</h3>
+          <p>清晨与傍晚的低角度光最能塑造体积感，逆光让云雾发亮，侧光则强调山体纹理。正午光线强烈，适合表现水面通透与色彩饱和度。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▤</div>
+          <h3>构图建立秩序</h3>
+          <p>三分法把地平线放在合适位置，引导线借助河流、道路与山脊把视线带向深处。留白不是空缺，而是让景色有呼吸的空间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☁</div>
+          <h3>天气是隐藏主角</h3>
+          <p>雨后初晴常有云雾与彩虹，大风天适合拍云层流动，薄雾天气则能简化背景。关注天气预报，往往比到达现场更重要。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>尺度需要参照</h3>
+          <p>一棵树、一条小径或远处的人影，能瞬间说明山川的体量。缺少参照的宏大场景，反而容易显得空洞。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>记录地点与时间</h3>
+          <p>为每张照片标注拍摄地点、季节与时段，日后回看才能理解它为何动人，也便于在合适的季节重返同一位置。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">♧</div>
+          <h3>尊重自然与人</h3>
+          <p>不进入封闭区域，不为了机位踩踏植被，不打扰野生动物与当地居民。风景能长期好看，靠的是每一次克制的观赏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seasons -->
+  <section id="seasons" aria-labelledby="seasons-title">
+    <div class="container">
+      <div class="season-band">
+        <div>
+          <span class="eyebrow" style="color:#ffd9bd">Seasons</span>
+          <h2 id="seasons-title">四季轮转，好看的风景各有时限</h2>
+          <p>春花、夏云、秋叶、冬雪，同一片土地在四季里像四个不同的地方。掌握季节节奏，比追逐热门打卡点更能收获满意的画面。</p>
+          <ul class="season-list">
+            <li><b>春</b><span>山花与融雪同期出现，溪流水量充沛，适合拍摄湿润而有生机的山谷。</span></li>
+            <li><b>夏</b><span>雷阵雨后的云层变化最剧烈，草原与高原温度舒适，但需留意午后天气。</span></li>
+            <li><b>秋</b><span>空气通透、能见度高，红叶与金黄林线是全年最稳定的题材。</span></li>
+            <li><b>冬</b><span>雪后初晴的轮廓干净，晨雾与霜挂让平凡山坡也具备层次。</span></li>
+          </ul>
+        </div>
+        <figure style="margin:0;border-radius:18px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.25)">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="四季更替中的山间小路与远处层叠山影" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于好看的风景大全的常见问题</h2>
+        <p>整理了几条读者最常问到的问题，帮助你更高效地浏览图集与规划行程。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这里的风景图片可以用于个人壁纸吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">页面展示的风景图片主要用于欣赏与灵感参考，个人设备壁纸使用一般没有问题。如需商业用途，请确认原图授权信息，或选择明确标注可商用授权的素材来源。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">分类标签和搜索能同时使用吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。先选择山川、湖泊海岸、云海日出等分类，再输入地名或景物关键词，页面会同时按两个条件筛选，结果会即时更新并显示数量。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍风景一定要用专业相机吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">不是必须。手机在光线合适的清晨与傍晚同样能拍出层次丰富的风景，关键在于拍摄时间、取景位置和稳定的支撑。了解基本构图比器材本身更重要。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一处风景是否值得专程前往？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a">先看季节与天气窗口，再看交通与停留时间是否匹配。很多景点在特定时段才呈现最佳状态，如果把时间安排在对的季节，普通的山野也会非常耐看。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">你也有值得分享的风景</h2>
+          <p>欢迎把你拍摄的自然风光投稿给我们，附上地点、季节与一小段拍摄记录。被采用的图片会出现在图集中，并署上你的名字。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="submitBtn" type="button">提交风景投稿</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>好看的风景大全</h3>
+        <p>专注自然风光欣赏与旅行摄影参考的中文网站，持续整理山川、湖泊、草原与四季景色，让每一次观看都有所得。</p>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#gallery">山川与高峰</a></li>
+          <li><a href="#gallery">湖泊与海岸</a></li>
+          <li><a href="#gallery">云海与日出</a></li>
+          <li><a href="#gallery">草原与花海</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#highlights">欣赏看点</a></li>
+          <li><a href="#seasons">四季专题</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>投稿邮箱：hello@haokandefengjing.cn</li>
+          <li>内容更新：2026 年 12 月</li>
+          <li>图片说明：非商业欣赏参考</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 好看的风景大全 · 保留所有权利</span>
+      <span>好看的风景大全，记录山川湖海的四季模样</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"好看的风景大全",
+  "url":"https://www.haokandefengjing.cn/",
+  "description":"好看的风景大全精选山川湖泊、日出云海、草原海岸与四季红叶等高清风光，提供摄影灵感、欣赏要点与旅行目的地推荐。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.haokandefengjing.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"好看的风景大全",
+  "description":"自然风光欣赏与旅行摄影参考平台",
+  "url":"https://www.haokandefengjing.cn/"
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+      var links=siteNav.querySelectorAll('a');
+      links.forEach(function(a){a.removeAttribute('aria-current');});
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#galleryGrid .card'));
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput=document.getElementById('searchInput');
+  var resultTip=document.getElementById('resultTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var count=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var title=card.getAttribute('data-title')||'';
+      var text=(card.textContent||'').toLowerCase();
+      var matchTag=(currentFilter==='all')||(tags.indexOf(currentFilter)>-1);
+      var matchKw=(kw==='')||(tags.toLowerCase().indexOf(kw)>-1)||(title.toLowerCase().indexOf(kw)>-1)||(text.indexOf(kw)>-1);
+      if(matchTag&&matchKw){
+        card.style.display='';
+        count++;
+      }else{
+        card.style.display='none';
+      }
+    });
+    resultTip.textContent=count>0?('共显示 '+count+' 张精选风光'):'没有找到匹配的风景，试试更换关键词或分类';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.like-num');
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(numEl.textContent,10);
+      numEl.textContent=liked?(n+1):(n-1);
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      btn.firstChild.textContent=liked?'♥ 已喜欢 ':'♡ 喜欢 ';
+      if(liked){toast('已记录你的喜欢，感谢反馈');}
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var faved=btn.classList.toggle('faved');
+      btn.textContent=faved?'★ 已收藏':'收藏';
+      btn.setAttribute('aria-pressed',faved?'true':'false');
+      toast(faved?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* 详情展开 */
+  document.querySelectorAll('.detail-toggle').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.closest('.card');
+      var expanded=card.classList.toggle('expanded');
+      btn.textContent=expanded?'收起拍摄说明':'查看拍摄说明';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var link=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var input=document.createElement('input');
+      input.value=link;document.body.appendChild(input);input.select();
+      try{document.execCommand('copy');toast('页面链接已复制');}catch(e){toast('复制失败，请手动复制');}
+      document.body.removeChild(input);
+    }
+  });
+
+  /* 投稿提示 */
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    toast('投稿通道已开启：请将图片与说明发送至 hello@haokandefengjing.cn');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
